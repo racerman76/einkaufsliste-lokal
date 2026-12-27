@@ -52,7 +52,7 @@ h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: v
 .item { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--line);
   border-radius: 12px; padding: 4px 6px 4px 12px; margin-bottom: 6px; }
 .item input[type=checkbox] { width: 24px; height: 24px; min-height: 0; accent-color: var(--green); flex: none; }
-.item .name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.item .name { flex: 1; min-width: 0; overflow-wrap: break-word; hyphens: auto; } /* nur zu lange Wörter trennen, sonst an Leerzeichen */
 .item .by { font-size: 12px; color: var(--muted); display: block; }
 .item .qty { border: none; background: none; color: var(--muted); padding: 6px; min-height: 0; }
 .item .del { border: none; background: none; color: var(--muted); min-width: 40px; }
@@ -116,6 +116,10 @@ dialog h2.griff { padding-right: 40px; }
   margin: 0 0 10px; padding: 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
 .symbolwahl button { font-size: 26px; padding: 4px 0; min-height: 44px; border: 2px solid transparent; border-radius: 10px; background: none; }
 .symbolwahl button.on { border-color: var(--green, #2e7d4f); background: var(--card, #fff); }
+.symbolwahl button img { width: 32px; height: 32px; display: block; margin: auto; }
+.symbolwahl h4 { grid-column: 1 / -1; margin: 6px 2px 0; font-size: 13px; color: var(--muted, #667); }
+#katSymbolSuche { width: 100%; margin: 0 0 6px; }
+.klein { font-size: 12px; margin: -4px 0 10px; }
 /* Spracheingabe */
 #micBtn.hoert { background: var(--red); border-color: var(--red); color: #fff; animation: puls 1.2s ease-in-out infinite; }
 @keyframes puls { 50% { opacity: .55; } }

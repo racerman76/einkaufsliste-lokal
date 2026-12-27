@@ -67,7 +67,7 @@ jobs:
       - name: Web-Dateien nach www kopieren
         run: |
           mkdir -p www
-          cp -r index.html app.js merge.js sort.js version.js catalog.js changelog.js sprache.js style.css manifest.webmanifest icons www/
+          cp -r index.html app.js merge.js sort.js version.js catalog.js changelog.js sprache.js symbolpaket.js style.css manifest.webmanifest icons www/
 
       - name: Capacitor installieren und Android-Projekt anlegen
         run: |
@@ -147,7 +147,7 @@ jobs:
       - name: Web-Dateien ins Programm kopieren, Versionsnummer setzen
         run: |
           mkdir -p desktop/app
-          cp -r index.html app.js merge.js sort.js version.js catalog.js changelog.js sprache.js style.css manifest.webmanifest icons desktop/app/
+          cp -r index.html app.js merge.js sort.js version.js catalog.js changelog.js sprache.js symbolpaket.js style.css manifest.webmanifest icons desktop/app/
           cd desktop && npm pkg set version="$VERSION"
 
       - name: Installer bauen (Einkaufsliste-lokal-Setup.exe)

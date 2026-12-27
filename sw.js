@@ -1,6 +1,6 @@
 // App-Dateien offline vorhalten. GitHub-API-Aufrufe (andere Domain) laufen nie über den Cache.
-const CACHE = 'einkaufl-v1'; // bei jeder Code-Änderung hochzählen (wie VERSION in version.js), damit Handys die neue Version laden
-const FILES = ['./', 'index.html', 'app.js', 'merge.js', 'sort.js', 'version.js', 'catalog.js', 'changelog.js', 'sprache.js', 'style.css', 'manifest.webmanifest',
+const CACHE = 'einkaufl-v2'; // bei jeder Code-Änderung hochzählen (wie VERSION in version.js), damit Handys die neue Version laden
+const FILES = ['./', 'index.html', 'app.js', 'merge.js', 'sort.js', 'version.js', 'catalog.js', 'changelog.js', 'sprache.js', 'symbolpaket.js', 'style.css', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));

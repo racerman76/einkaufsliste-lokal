@@ -2,6 +2,17 @@
 // und beim Bauen als Release-Beschreibung auf GitHub verwendet.
 export const AENDERUNGEN = [
   {
+    version: '1.1.0', titel: 'Über 300 Bilder, Rückgängig beim Löschen, Einheit als Pflicht',
+    punkte: [
+      'Unter 🧺 → ✎ → „🍎 Bilder“ gibt es jetzt rund 300 fertige Bilder zum Antippen – Lebensmittel, Getränke, Drogerie, Haushalt, Werkzeug, Garten, Schreibwaren und Kleidung. Mit Suchfeld, das schon mit dem Artikelnamen vorbelegt ist. Funktioniert ohne Internet.',
+      'Löschen lässt sich rückgängig machen: beim ✕ am Artikel, bei „Erledigte entfernen“, beim zweiten Antippen einer Kachel und im Bearbeiten-Fenster.',
+      'In der Symbol-Auswahl 🧺 muss jetzt neben der Menge auch die Einheit gewählt werden (z. B. Stück, l, kg, Pck.) – auch bei „… hinzufügen“ in der Suche. Beim normalen Ändern eines Artikels bleibt beides freiwillig.',
+      'Unbekannte Artikel landen jetzt unter „Sonstiges“ statt in der Kategorie des vorher eingegebenen Artikels. Eine von Hand gewählte Kategorie bleibt erhalten.',
+      'Lange Artikelnamen werden nicht mehr mitten im Wort umgebrochen, sondern an Leerzeichen bzw. mit Silbentrennung.',
+      'Bilder: OpenMoji (openmoji.org), Lizenz CC BY-SA 4.0.',
+    ],
+  },
+  {
     version: '1.0.0', titel: 'Einkaufsliste lokal – erste Version',
     punkte: [
       'Eigenständige Einkaufsliste, die alles nur auf dem eigenen Gerät speichert – kein GitHub-Konto, kein Token, kein Internet nötig. Teilen mit anderen gibt es hier nicht.',

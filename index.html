@@ -89,21 +89,25 @@
       <label>Symbol <input id="katIcon" placeholder="z. B. 🍎 – leer = 🛒 Einkaufswagen" autocomplete="off" maxlength="8"></label>
       <div class="bildzeile">
         <div id="katVorschau" class="vorschau" title="Vorschau"></div>
-        <button type="button" id="katSymbolWahl" class="secondary" aria-expanded="false">🍎 Symbole</button>
+        <button type="button" id="katSymbolWahl" class="secondary" aria-expanded="false">🍎 Bilder</button>
         <button type="button" id="katFoto" class="secondary">📷 Foto</button>
         <button type="button" id="katBildWahl" class="secondary">🖼 Galerie</button>
         <button type="button" id="katBildWeg" class="secondary" title="Bild entfernen" aria-label="Bild entfernen">✕</button>
         <input id="katBildDatei" type="file" accept="image/*" hidden>
         <input id="katFotoDatei" type="file" accept="image/*" capture="environment" hidden>
       </div>
-      <div id="katSymbole" class="symbolwahl" hidden></div>
+      <div id="katSymbolBox" hidden>
+        <input id="katSymbolSuche" type="search" placeholder="Bild suchen, z. B. Zahnbürste" autocomplete="off" aria-label="Bild suchen">
+        <div id="katSymbole" class="symbolwahl"></div>
+        <p class="muted klein">Bilder: <a href="https://openmoji.org" target="_blank" rel="noopener">OpenMoji</a> (CC BY-SA 4.0)</p>
+      </div>
       <label>Kategorie <select id="katCat"></select></label>
       <div class="row">
         <button value="save" class="primary">Speichern</button>
         <button value="cancel" formnovalidate class="secondary">Abbrechen</button>
       </div>
       <button id="katDel" value="aus" formnovalidate class="danger wide">Aus der Auswahl entfernen</button>
-      <p class="muted">„🍎 Symbole“ zeigt alle vorhandenen Symbole zum Antippen. Ein eigenes Bild ersetzt das Symbol – in der Auswahl 🧺 und in der Liste. Foto oder Bild aus der Galerie, es wird automatisch klein zugeschnitten.</p>
+      <p class="muted">„🍎 Bilder“ zeigt rund 300 fertige Bilder (mit Suche) und alle Emojis zum Antippen. Ein eigenes Bild ersetzt das Symbol – in der Auswahl 🧺 und in der Liste. Foto oder Bild aus der Galerie, es wird automatisch klein zugeschnitten.</p>
     </form>
   </dialog>
 

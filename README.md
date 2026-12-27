@@ -35,5 +35,8 @@ In der App unter ⚙ → „Nach Updates suchen“. Ein Update wird einfach übe
 - Selbsttests: `for t in *.test.mjs; do node $t; done`
 
 ```
-export const VERSION = '1.0.0';
+export const VERSION = '1.1.0';
 ```
+
+## Bildnachweis
+Die Bilder unter „🍎 Symbole & Bilder“ stammen aus [OpenMoji](https://openmoji.org) – the open-source emoji and icon project, Lizenz [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Deutsche Namen aus [Emojibase](https://emojibase.dev)/CLDR. Datei: `symbolpaket.js`.
